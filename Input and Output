@@ -1,0 +1,4 @@
+int x = 10;
+cin >> x ;
+cout << "the value of x :" << x ;
+
